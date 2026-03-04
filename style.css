@@ -52,9 +52,14 @@ header {
   }
   .video-wrapper {
     display: flex;
-    align-items: center; 
-    max-width: 1000px;
+    justify-content: center;
+    align-items: center;
+    max-width: 900px;
     width: 90%;
+  }
+
+  iframe {
+    border-radius: 20px;
   }
   
   .video-wrapper video {
@@ -99,7 +104,6 @@ header {
     font-size: 20px;
     color: #000000;
     max-width: 900px;
-    padding-left: 230px;
     line-height: 2;
   }
 
@@ -110,7 +114,7 @@ header {
   .about-me-heading {
     font-size: 26px;
     color: #ebebeb;
-    margin-left: 120px;
+    /* margin-left: 120px; */
     margin-top:80px;
   }
 
@@ -256,12 +260,12 @@ header {
   }
 
   .description-container {
-    display: flex;
+    /* display: flex;
     justify-content: center;
     gap: 30px;
     margin-top: 50px;
     flex-wrap: wrap;
-    margin-left: 125px;
+    margin-left: 15%; */
     animation: jumpIn 4s ease forwards;
   }
 
@@ -384,13 +388,13 @@ header {
     padding: 20px;
     overflow-y: auto;
   }
-  .full-description-img1
+  /* .full-description-img1
   {
     width:500px ;
     height:250px ;
     margin-left: 20px;
-     margin-right: 20px;
-  }
+    margin-right: 20px;
+  } */
   .full-description-img2
   {
     width:560px;
@@ -411,14 +415,13 @@ header {
   .service {
     text-align: center;
     background: #ebebeb;
+    width: 100%;
     border-radius: 8px;
   }
   
   .service-heading {
     font-weight: bold;
     font-size: 26px;
-    margin-top: 40px;
-    margin-left: -1060px;
   }
   
   .box, .box2 {
@@ -430,24 +433,6 @@ header {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease-in-out;
     position: relative; /* Add this to enable the transition */
-  }
-  
-  /* Positioning for box2 */
-  .box {
-    margin-top: 50px;
-    margin-left: 140px;
-  }
-  .box span{
-    margin-top: -20px;
-    font-size: large;
-  }
-  
-  .box2 {
-    margin-top: -170px;
-    margin-left: 740px;
-  }
-  .box2 span{
-    font-size: large;
   }
   
   .box:hover, .box2:hover {
@@ -466,10 +451,10 @@ header {
     text-decoration: none;
   }
   
-  .service .box p {
+  /* .service .box p {
     margin-top: 10px;
     margin-left: 10px;
-  }
+  } */
   .contact-heading{
     font-weight: bold;
     font-size: 26px;
@@ -492,9 +477,8 @@ header {
     max-width: 1200px;
     margin: auto;
     flex-wrap: wrap;
-    
   }
-  
+
   .contact-text {
     flex: 1;
     min-width: 200px;
@@ -505,13 +489,12 @@ header {
     line-height: 1.6;
     margin-top:50px;
     margin-left: -30px;
-  
   }
+  
   .contact-text p span {
     font-size: 20px;
     margin-left: -5px;
   }
-
   
   .contact-form {
     flex: 1;
@@ -562,6 +545,7 @@ header {
     display: inline-block;
     background: #cf8888;
     color: #ffffff;
+    width: 15%;
     padding: 12px 24px;
     border-radius: 50px 30px 50px 30px; /* curved edges */
     box-shadow: 0 4px 12px rgba(0,0,0,0.15);
@@ -575,6 +559,7 @@ header {
   }
   
   .connect-animated {
+    text-align: center !important;
     font-size: 18px;
     font-weight: 600;
     display: inline-flex;
@@ -583,7 +568,6 @@ header {
   }
   
   .arrow {
-    margin-left: 10px;
     display: inline-block;
     transform: translateX(0);
     transition: transform 0.3s;
@@ -591,7 +575,7 @@ header {
   
   /* Slide hover effect for the arrow */
   .connect-bubble:hover .arrow {
-    transform: translateX(-80px);
+    transform: translateX(160px);
   }
   
   /* Footer Styling */
@@ -606,14 +590,13 @@ header {
 }
 
 .footer-content {
-  max-width: 1200px;
-  margin: 0 auto;
+  width: 100%
 }
 
 .footer p {
   font-size: 20px;
-  margin-top: 50px; /* Space from the top */
-  margin-bottom: 10px; /* Space at the bottom */
+  /* margin-top: 50px; Space from the top */
+  /* margin-bottom: 10px; Space at the bottom */
   text-align: left; /* Center the footer content text */
   color: #333; /* Dark color for text visibility */
   line-height: 1.5; /* Improve readability */
@@ -623,8 +606,8 @@ header {
   display: flex;
   justify-content: center;
   gap: 15px;
-  margin-top: -46px;
-  margin-right: -900px;
+  /* margin-top: -46px;
+  margin-right: -900px; */
 }
 
 .social-icon {
@@ -652,37 +635,84 @@ header {
   color: #f5a623; /* SMS yellow */
 }
 
+.about-table-wrapper {
+  margin: 60px auto;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.about-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111;
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.about-table thead {
+  background: #cf8888;
+}
+
+.about-table th {
+  padding: 18px;
+  font-size: 20px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.about-table td {
+  padding: 16px;
+  text-align: center;
+  font-size: 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.about-table tbody tr:hover {
+  background: rgba(207, 136, 136, 0.15);
+  transition: 0.3s ease;
+}
+
+.about-table td span {
+  font-size: 14px;
+  color: #cf8888;
+}
+
 .curved-background {
   position: relative;
-  width: 98%;
+  width: 100%;
   height: 70vh;
   background: #cf8888; /* Background color */
   overflow: hidden; /* Ensures the curve doesn't overflow */
-  border-radius: 20% 20% 100% 100%; /* Slight curve on top, full curve on the bottom */
+  border-radius: 140px 140px 100% 100%; /* Slight curve on top, full curve on the bottom */
 }
 .curved-background-2 {
-  position: relative;
+  /* position: relative;
+  left: 5%; */
   width: 100%;
-  height: 120vh;
+  /* height: 120vh; */
   background: #000000; /* Background color */
   overflow: hidden; /* Ensures the curve doesn't overflow */
-  border-radius: 30% 30% 13% 13%; /* Slight curve on top, full curve on the bottom */
+  border-radius: 40px; /* Slight curve on top, full curve on the bottom */
 }
 .curved-background-3 {
-  position: relative;
+  /* position: relative; */
+  /* margin:20 */
   width: 100%;
-  height: 190vh;
-  background: #000000; /* Background color */
-  overflow: hidden; /* Ensures the curve doesn't overflow */
-  border-radius: 20% 20% 13% 13%; /* Slight curve on top, full curve on the bottom */
+  background: #000000; 
+  overflow: hidden; 
+  border-radius: 30px; 
 }
+
 .curved-background-4 {
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: auto;
   background: #000000; /* Background color */
-  overflow: hidden; /* Ensures the curve doesn't overflow */
-  border-radius: 30% 30% 13% 13%; /* Slight curve on top, full curve on the bottom */
+  overflow: hidden; 
+  border-radius: 65px 0 65px 0; /* Slight curve on top, full curve on the bottom */
 }
 
 
@@ -1047,7 +1077,7 @@ header {
               }
             
               .arrow {
-                margin-left: 5px;
+                margin-right: 15px;
               }
               .footer {
                 background-color: #ebebeb; 
